@@ -1,6 +1,7 @@
 package BehavioralPatterns.ObserverPattern;
 
 import java.util.ArrayList;
+import java.util.Scanner;
 
 interface Observer {
     void update(int temp);
@@ -81,5 +82,59 @@ public class WithObserverPattern {
 
         station.detach(device);
         station.setTemp(26);
+    }
+}
+
+class PatternPrinting{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        if (n < 3 || n % 2 == 0) {
+            System.out.println("Invalid input");
+            return;
+        }
+
+        int mid = n / 2;
+        int width = 3 * n - 2;
+
+        // Upper portion
+        for (int i = 0; i < n + 2; i++) {
+
+            for (int j = 0; j < mid; j++) {
+                System.out.print("  ");
+            }
+
+            for (int j = 0; j < width; j++) {
+
+                if (j == 0 || j == width - 1 ||
+                        (i == 0 && (j < n || j >= 2 * n - 2)) ||
+                        (i < n && (j == n - 1 || j == 2 * n - 2)) ||
+                        (i == n - 1 && j >= n - 1 && j <= 2 * n - 2)) {
+
+                    System.out.print("e ");
+                } else {
+                    System.out.print("  ");
+                }
+            }
+            System.out.println();
+        }
+
+        // Lower star pyramids
+        for (int i = 0; i <= mid; i++) {
+            for (int j = 0; j < width + 2 * mid; j++) {
+
+                if (Math.abs(j - mid) <= i ||
+                        Math.abs(j - (width - 1 + mid)) <= i) {
+
+                    System.out.print("* ");
+                } else {
+                    System.out.print("  ");
+                }
+            }
+            System.out.println();
+        }
+
+        sc.close();
     }
 }
