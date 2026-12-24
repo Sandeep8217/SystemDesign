@@ -10,5 +10,6 @@ public class WithSingletonPattern {
         System.out.println(appSettings.getApiKey());
         System.out.println(appSettings1.getApiKey());
         System.out.println(appSettings == appSettings1);
+        System.out.println(appSettings == appSettings2);
     }
 }
