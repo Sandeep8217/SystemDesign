@@ -1,6 +1,4 @@
-package CreationalPattern.SingletonPattern.Solution;
-
-import java.sql.SQLOutput;
+package CreationalPattern.SingletonPattern.FactoryPattern.Solution;
 
 public class WithSingletonPattern {
     public static void main(String[] args) throws CloneNotSupportedException {

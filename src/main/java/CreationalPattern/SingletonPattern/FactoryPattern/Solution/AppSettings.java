@@ -1,4 +1,4 @@
-package CreationalPattern.SingletonPattern.Solution;
+package CreationalPattern.SingletonPattern.FactoryPattern.Solution;
 
 public class AppSettings {
     // Step 1: Private static instance of the class
