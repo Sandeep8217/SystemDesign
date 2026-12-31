@@ -1,4 +1,4 @@
-package StructuralPattern.Problem;
+package StructuralPattern.AdapterPattern;
 
 public class Client {
     public static void main(String[] args) {

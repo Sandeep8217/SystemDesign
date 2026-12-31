@@ -1,4 +1,4 @@
-package StructuralPattern.Problem;
+package StructuralPattern.AdapterPattern;
 
 public class SendGridService {
     public void sendEmail(String recipient , String Title , String Content){

@@ -1,4 +1,4 @@
-package StructuralPattern.Problem;
+package StructuralPattern.AdapterPattern;
 
 public class EmaillNotificationService implements NotificationService{
     @Override

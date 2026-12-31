@@ -1,4 +1,4 @@
-package StructuralPattern.Problem;
+package StructuralPattern.AdapterPattern;
 
 public class SendGridAdpater implements NotificationService{
     private SendGridService sendGridService;
